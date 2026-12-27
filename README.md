@@ -1,0 +1,5 @@
+# Les aventures de Gus
+
+Vidéos de la série animée.
+
+- `episode-1.mp4` : Tout à 1 €, épisode 1, « Vendu »
